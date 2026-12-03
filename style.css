@@ -85,17 +85,23 @@ ul li a.active {
       padding: 0;
       cursor: url('star.png') 16 16, auto;
   }
-  p{
+  /*
+  .container{
+    text-align: right;
+    padding: 1px 1px 1px;
+  }
+  .p{
     text-align: center;
     
-    margin: 25px 25px 25px;
+    padding: 1px 1px 1px;
   }
-}
+  
 
 a {
     padding: 5px 12px;
 }
-  
+ */
+}
 
 .container {
   display: flex;
@@ -110,7 +116,7 @@ h1, h2, h3, h4, h5 {
 p{
   text-align: center;
   
-  margin: 25px 200px 25px;
+  margin: 25px 25px 25px;
 }
 
 .wrapper {
